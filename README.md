@@ -20,4 +20,4 @@ dsh plugin add github:Suxeca/dsh-science-map
 
 ## 许可 / License
 
-MIT License — 见 [`LICENSE`](LICENSE)。该文件由发布脚本从源仓库根目录自动复制。
+MIT Non-Commercial License (MIT-NC) — 见 [`LICENSE`](LICENSE)（仅限非商业用途，商用需书面授权）。该文件由发布脚本从源仓库根目录自动复制。
